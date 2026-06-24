@@ -1,0 +1,14 @@
+# Dependencies (auto-generadas)
+node_modules
+package-lock.json
+
+# Reportes y logs (generados en runtime)
+allure-results
+allure-report
+logs
+
+# Binarios de la app
+apps
+
+# Config local de tooling (no formatear)
+.claude
